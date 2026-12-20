@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:21:38.296Z",
+  "generatedAt": "2026-12-20T05:11:06.967Z",
   "channelId": "UCE6VXOmQeNKBqVspyX5qoWA",
   "channelHandle": "@thefoodican",
   "items": [
@@ -17,11 +17,11 @@
       ],
       "finds": false,
       "category": "travel",
-      "location": "Heathrow Airport to relax",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "locationSource": null
+      "location": "Cathay Pacific Lounge",
+      "latitude": 51.4696849,
+      "longitude": -0.4592819,
+      "locationPrecision": "exact",
+      "locationSource": "youtube"
     },
     {
       "id": "wGQ-oRkQSRc",
