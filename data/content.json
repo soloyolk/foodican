@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T14:36:17.378Z",
+  "generatedAt": "2026-12-21T05:48:07.965Z",
   "channelId": "UCE6VXOmQeNKBqVspyX5qoWA",
   "channelHandle": "@thefoodican",
   "items": [
     {
       "id": "6AJrObIb3oY",
       "title": "What's the name of this dish???",
-      "description": "I ordered this Indian dish recently and I totally forgot the name of it. Any idea what it is?\n\nIf you guessed chicken ... yes ... you're right 😆 Can't say I've had this anywhere else, but definitely gave fajita + korma vibes.\n\n#FoodicanAdventures #IndianFood #WhatsThatName",
+      "description": "I ordered this Indian dish recently and I totally forgot the name of it. Any idea what it is? If you guessed chicken ... yes ... you're right 😆 Can't say I've had this anywhere else, but definitely gave fajita + korma vibes. #FoodicanAdventures #IndianFood #WhatsThatName",
       "url": "https://www.youtube.com/shorts/6AJrObIb3oY",
-      "thumbnail": "https://i3.ytimg.com/vi/6AJrObIb3oY/hqdefault.jpg",
-      "publishedAt": "2026-12-20T14:03:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6AJrObIb3oY/hqdefault.jpg",
+      "publishedAt": "2026-12-20T14:03:06Z",
       "updatedAt": "2026-12-20T14:06:58+00:00",
       "isShort": true,
       "categories": [
@@ -17,11 +17,11 @@
       ],
       "finds": false,
       "category": "food",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "locationSource": null
+      "location": "Frisco",
+      "latitude": 33.1496718,
+      "longitude": -96.835567,
+      "locationPrecision": "exact",
+      "locationSource": "youtube"
     },
     {
       "id": "WsRE60JjGJI",
