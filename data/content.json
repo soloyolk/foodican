@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:08:08.842Z",
+  "generatedAt": "2026-12-27T05:53:36.447Z",
   "channelId": "UCE6VXOmQeNKBqVspyX5qoWA",
   "channelHandle": "@thefoodican",
   "items": [
@@ -18,11 +18,11 @@
       ],
       "finds": false,
       "category": "tech",
-      "location": "",
-      "latitude": null,
-      "longitude": null,
-      "locationPrecision": null,
-      "locationSource": null
+      "location": "Frisco",
+      "latitude": 33.1496718,
+      "longitude": -96.835567,
+      "locationPrecision": "exact",
+      "locationSource": "youtube"
     },
     {
       "id": "UVzGowaDUVc",
