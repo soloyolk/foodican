@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-27T05:53:36.447Z",
+  "generatedAt": "2026-12-30T06:40:05.560Z",
   "channelId": "UCE6VXOmQeNKBqVspyX5qoWA",
   "channelHandle": "@thefoodican",
   "items": [
+    {
+      "id": "Es55Sk2hXDU",
+      "title": "Sweet Treats & Dessert Cravings?! 🍦🍰 | MilkyTreats, Plano, TX",
+      "description": "Always room for something sweet! 🍦 Stopped by MilkyTreats in Plano to satisfy those dessert cravings. Nothing like finding a fun spot to grab a little something sweet and treat yourself! Whether you're wrapping up a good meal or just looking for an excuse to indulge, dessert is always a good idea. 🤤 What's your go-to dessert? Are you team ice cream, milkshakes, or something a little more adventurous? #FoodicanAdventures #MilkyTreats #DFWFoodie #IceCreamDonut #DessertLovers #PlanoTX",
+      "url": "https://www.youtube.com/watch?v=Es55Sk2hXDU",
+      "thumbnail": "https://i.ytimg.com/vi/Es55Sk2hXDU/hqdefault.jpg",
+      "publishedAt": "2026-12-29T23:03:31Z",
+      "updatedAt": "2026-12-29T23:03:31Z",
+      "isShort": false,
+      "categories": [
+        "food"
+      ],
+      "finds": false,
+      "category": "food",
+      "location": "Plano, TX",
+      "latitude": 33.0136764,
+      "longitude": -96.6925096,
+      "locationPrecision": "city",
+      "locationSource": "geocoding"
+    },
     {
       "id": "H_K6z-3L4xY",
       "title": "Coleman Snap 'N Go 35 Qt Cooler Review | Cool Food, Convenient Tech! 🧊",
